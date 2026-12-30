@@ -294,7 +294,7 @@ Apple review typically takes 1-2 days. The release PR to `main` is opened at spr
 
 **Dependency vulnerabilities — Dependabot**
 
-Dependabot is enabled via `.github/dependabot.yml`. It scans dependencies weekly and opens PRs automatically when a vulnerability is found or a new version is available.
+Dependabot is enabled via `.github/dependabot.yml`. It scans dependencies weekly and opens PRs automatically when a vulnerability is found or a new version is available. (Turned off in this public copy: the exercise is finished.)
 
 ```yaml
 # .github/dependabot.yml

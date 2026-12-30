@@ -399,7 +399,7 @@ expect(applyButton).toBeEnabled()
 
 **Vulnerabilidades de dependencias — Dependabot**
 
-Dependabot está habilitado vía `.github/dependabot.yml`. Escanea dependencias semanalmente y abre PRs automáticamente cuando se encuentra una vulnerabilidad.
+Dependabot está habilitado vía `.github/dependabot.yml`. Escanea dependencias semanalmente y abre PRs automáticamente cuando se encuentra una vulnerabilidad. (Apagado en esta copia pública: el ejercicio está terminado.)
 
 **Auditoría de dependencias — `npm audit`**
 
