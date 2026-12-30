@@ -6,7 +6,7 @@ _[Read this in English](README.md)_
 
 ## Qué es este repositorio y cómo fue construido
 
-El brief (`OCC brief (not in this repo)`) pide una app de búsqueda de empleo: login, búsqueda/filtros/orden, detalle de vacante con swipe, postular/favoritos, una pantalla de actividades y notificaciones push locales. Construir esas pantallas nunca fue la parte difícil de este ejercicio. Lo que realmente se evalúa en un Lead son las decisiones _alrededor_ del código: cómo está organizado el codebase, qué convenciones seguiría un equipo de ingenieros, y cómo esas convenciones sobreviven al contacto con nuevas features y nuevos colaboradores — incluyendo colaboradores de IA, ya que así se escribió gran parte de este repositorio.
+El brief de OCC, que es suyo y no está en este repositorio, pide una app de búsqueda de empleo: login, búsqueda/filtros/orden, detalle de vacante con swipe, postular/favoritos, una pantalla de actividades y notificaciones push locales. Construir esas pantallas nunca fue la parte difícil de este ejercicio. Lo que realmente se evalúa en un Lead son las decisiones _alrededor_ del código: cómo está organizado el codebase, qué convenciones seguiría un equipo de ingenieros, y cómo esas convenciones sobreviven al contacto con nuevas features y nuevos colaboradores — incluyendo colaboradores de IA, ya que así se escribió gran parte de este repositorio.
 
 Así que la prioridad aquí se invirtió: en lugar de "entregar las pantallas", primero se hizo legible la arquitectura y el proceso, y luego se construyeron las pantallas sobre esa base. Concretamente:
 
